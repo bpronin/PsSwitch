@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PsSwitch (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "PsSwitch (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
